@@ -1,0 +1,33 @@
+.home{
+    background-image: url("./back.jpg");
+    background-size: cover;
+    height: 100vh;
+   overflow: auto;
+ 
+}
+.home-content{
+    
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+ overflow: auto;
+
+    text-align: center;
+    color: rgb(138, 138, 138);
+    margin-top: 250px;
+    
+}
+.layer{
+    background-color: rgba(0, 0, 0, 0.562);
+    height: 100vh;
+    overflow: auto;
+    
+}
+button{
+padding: 15px 20px ;
+border-radius: 20px;
+border: 2px;
+border-color: beige;
+
+
+}
